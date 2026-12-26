@@ -3,6 +3,7 @@
 # GIO THE CODER
 
 ### PYTHON / AI / MACHINE LEARNING
+<img width="736" height="414" alt="image" src="https://github.com/user-attachments/assets/d4efe02c-31f2-4810-9904-5a1faf61b529" />
 
 `SYSTEM INITIALIZED — LEARNING IN PROGRESS`
 
